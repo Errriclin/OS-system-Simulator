@@ -1,0 +1,52 @@
+test_compile_all_io_and_blank_lines (test_fs.FileSystemTests) ... ok
+test_compiler_error_keeps_previous_contents (test_fs.FileSystemTests) ... ok
+test_copy_independence_and_type_preservation (test_fs.FileSystemTests) ... ok
+test_corrupt_existing_disk_rejected_without_modification (test_fs.FileSystemTests) ... ok
+test_deep_tree (test_fs.FileSystemTests) ... ok
+test_disk_full_rolls_back_and_shrink_reclaims (test_fs.FileSystemTests) ... ok
+test_empty_file_owns_exclusive_block (test_fs.FileSystemTests) ... ok
+test_executable_one_byte_and_multi_block (test_fs.FileSystemTests) ... ok
+test_fat_can_reference_block_255 (test_fs.FileSystemTests) ... ok
+test_paths_and_nonempty_directory_errors (test_fs.FileSystemTests) ... ok
+test_readonly_write_and_delete_protection (test_fs.FileSystemTests) ... ok
+test_root_capacity_and_subdirectory_expansion (test_fs.FileSystemTests) ... ok
+test_second_process_cannot_open_active_disk (test_fs.FileSystemTests) ... ok
+test_seed_geometry_and_binary_directory_entries (test_fs.FileSystemTests) ... ok
+test_utf8_hash_character_and_persistence (test_fs.FileSystemTests) ... ok
+test_editor_compiles_and_bad_edit_keeps_disk_contents (test_gui.GuiIntegrationTests) ... ok
+test_nul_input_and_invalid_seed_are_rejected_before_core_call (test_gui.GuiIntegrationTests) ... ok
+test_readonly_action_protects_content_and_command_seed_syncs (test_gui.GuiIntegrationTests) ... ok
+test_simulation_reset_preserves_utf8_disk_and_ui_selection (test_gui.GuiIntegrationTests) ... ok
+test_view_projects_real_state_and_paused_clock (test_gui.GuiIntegrationTests) ... ok
+test_disk_size_and_seed (test_integration.IntegrationTests) ... ok
+test_execution_uses_loaded_memory_snapshot (test_integration.IntegrationTests) ... ok
+test_format_rejects_live_process_then_reset_preserves_disk (test_integration.IntegrationTests) ... ok
+test_long_program_crosses_blocks_but_memory_exact (test_integration.IntegrationTests) ... ok
+test_mixed_random_stress_preserves_invariants (test_integration.IntegrationTests) ... ok
+test_persistence_utf8_and_literal_hash (test_integration.IntegrationTests) ... ok
+test_rejected_source_keeps_original_disk_bytes (test_integration.IntegrationTests) ... ok
+test_resource_pressure_and_recovery (test_integration.IntegrationTests) ... ok
+test_seeded_random_reproducible (test_integration.IntegrationTests) ... ok
+test_snapshot_handles_long_paths_and_saturated_history (test_integration.IntegrationTests) ... ok
+test_assignment_wraparound_and_end_release (test_sim.SimulatorTests) ... ok
+test_device_contention_fifo_reassignment_stays_blocked (test_sim.SimulatorTests) ... ok
+test_empty_idle_advances_clock_without_allocating_resources (test_sim.SimulatorTests) ... ok
+test_end_on_sixth_instruction_does_not_resurrect_pcb (test_sim.SimulatorTests) ... ok
+test_exact_byte_allocation_fragmentation_and_coalescing (test_sim.SimulatorTests) ... ok
+test_io_on_sixth_instruction_dominates_slice_expiry (test_sim.SimulatorTests) ... ok
+test_io_one_unit_begins_after_request_and_runs_during_idle (test_sim.SimulatorTests) ... ok
+test_pending_admission_is_fifo_even_when_later_job_fits (test_sim.SimulatorTests) ... ok
+test_pending_queue_capacity_is_bounded_and_failure_preserves_state (test_sim.SimulatorTests) ... ok
+test_quantum_exactly_six_and_context_preserved (test_sim.SimulatorTests) ... ok
+test_reject_program_larger_than_user_memory_without_allocations (test_sim.SimulatorTests) ... ok
+test_reset_releases_every_runtime_resource_and_preserves_disk (test_sim.SimulatorTests) ... ok
+test_running_and_pending_program_snapshots_survive_edit_delete (test_sim.SimulatorTests) ... ok
+test_same_type_simultaneous_completions_assign_two_waiters_fifo (test_sim.SimulatorTests) ... ok
+test_seed_replays_arrivals_and_state_including_idle (test_sim.SimulatorTests) ... ok
+test_simultaneous_device_completions_not_lost (test_sim.SimulatorTests) ... ok
+test_ten_pcb_limit_and_external_admission_queue (test_sim.SimulatorTests) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 8.325s
+
+OK

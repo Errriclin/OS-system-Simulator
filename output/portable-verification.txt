@@ -1,0 +1,4 @@
+PASS: copied Windows x64 bundle launches from a Chinese path with spaces and unrelated working directory
+PASS: PATH excludes Python and compiler directories; first launch creates a 16,384-byte disk beside the executable
+PASS: packaged C kernel executes a process; GUI restart preserves exact disk bytes and UTF-8 file contents
+PASS: invalid existing disk fails startup without modifying the file
